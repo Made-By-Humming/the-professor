@@ -1,0 +1,58 @@
+[
+ {
+  "file": "img/wall/newton.webp",
+  "title": "Portrait of Isaac Newton (1642-1727)",
+  "creator": "Godfrey Kneller",
+  "date": "1689",
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"
+ },
+ {
+  "file": "img/wall/boyle.webp",
+  "title": "Portrait of Robert Boyle (1627-1691)",
+  "creator": "Johann Kerseboom (died 1708)",
+  "date": "between circa 1689 and circa 1690",
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Boyle_by_Johann_Kerseboom.jpg"
+ },
+ {
+  "file": "img/wall/halley.webp",
+  "title": "Edmond Halley, 1656-1742, Astronomer Royal",
+  "creator": "Godfrey Kneller",
+  "date": "before 1721",
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Edmond_Halley,_1656-1742,_Astronomer_Royal_RMG_BHC2734.tiff"
+ },
+ {
+  "file": "img/wall/darwin.webp",
+  "title": "Charles Darwin",
+  "creator": "John Collier",
+  "date": "1883 copy of 1881 original",
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Robert_Darwin_by_John_Collier.jpg"
+ },
+ {
+  "file": "img/wall/faraday.webp",
+  "title": "Portrait of Michael Faraday",
+  "creator": "George Richmond / Michael Faraday",
+  "date": "1852",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Michael_Faraday_MET_DP829484.jpg"
+ },
+ {
+  "file": "img/wall/ada.webp",
+  "title": "Ada Lovelace (cropped)",
+  "creator": null,
+  "date": null,
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_(cropped).jpg"
+ },
+ {
+  "file": "img/wall/royal.webp",
+  "title": "Object : Scientific researches ! New discoveries in pneumaticks ! : or an Experimental lecture on the powers of air : [estampe] / J.s Gillray del. ; C. Starcke scp.",
+  "creator": "Starcke, C.. Graveur Gillray, James (1756-1815). Dessinateur du modèle",
+  "date": "1802",
+  "license": "public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Object_-_Scientific_researches_!_New_discoveries_in_pneumaticks_!_-_or_an_Experimental_lecture_on_the_powers_of_air_-_estampe_-_J.s_Gillray_del._;_C._Starcke_scp._-_btv1b108440656.jpg"
+ }
+]

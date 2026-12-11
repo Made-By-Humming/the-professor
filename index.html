@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Professor: ask him anything</title>
+<meta name="description" content="A grumpy professor who sits on your desktop and answers anything out loud. Free for Mac and Windows.">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?10">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/examples/jsm/"}}</script>
+</head>
+<body>
+<main>
+<section class="hero" id="top">
+  <button class="lang" type="button" lang="ko">한국어</button>
+  <h1 class="logo"><span>The Professor</span></h1>
+  <div class="wall">
+    <div class="prof">
+      <div class="monitor" role="status" aria-live="polite"><p data-ko="물어보게.">Ask me.</p></div><i class="pole"></i>
+      <button class="sit" type="button" aria-label="Poke the professor. Drag or use the arrow keys to roll him" data-ko-label="교수 찔러보기. 끌거나 화살표 키로 굴리기"><img src="img/full.webp" width="762" height="1400" alt="The professor in his wheelchair, head tilted" draggable="false"><canvas aria-hidden="true"></canvas></button>
+    </div>
+    <button class="fellow on" type="button" data-who="newton" style="--i:0" aria-label="Newton: Why do things fall?" data-ko-label="뉴턴: 사과는 왜 떨어지나?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-newton"><path d="M350 469H487V550L468 569H369L350 550Z"/></clipPath><image href="img/wall/newton.webp" width="800" height="1000"/><path d="M350 469H487V550L468 569H369L350 550Z"/><g class="jaw"><g clip-path="url(#c-newton)"><image href="img/wall/newton.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="사과는 왜 떨어지나?">Why do things fall?</span></button>
+    <button class="fellow" type="button" data-who="boyle" style="--i:1" aria-label="Boyle: What if I squeeze air?" data-ko-label="보일: 공기를 누르면?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-boyle"><path d="M301 501H443V568L423 588H321L301 568Z"/></clipPath><image href="img/wall/boyle.webp" width="800" height="1000"/><path d="M301 501H443V568L423 588H321L301 568Z"/><g class="jaw"><g clip-path="url(#c-boyle)"><image href="img/wall/boyle.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="공기를 누르면?">What if I squeeze air?</span></button>
+    <button class="fellow" type="button" data-who="halley" style="--i:2" aria-label="Halley: When is my comet back?" data-ko-label="핼리: 내 혜성은 언제 오지?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-halley"><path d="M272 501H421V589L400 610H293L272 589Z"/></clipPath><image href="img/wall/halley.webp" width="800" height="1000"/><path d="M272 501H421V589L400 610H293L272 589Z"/><g class="jaw"><g clip-path="url(#c-halley)"><image href="img/wall/halley.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="내 혜성은 언제 오지?">When is my comet back?</span></button>
+    <button class="fellow" type="button" data-who="darwin" style="--i:3" aria-label="Darwin: What's for dinner?" data-ko-label="다윈: 저녁 뭐 먹지?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-darwin"><path d="M326 493H482V595L460 617H348L326 595Z"/></clipPath><image href="img/wall/darwin.webp" width="800" height="1000"/><path d="M326 493H482V595L460 617H348L326 595Z"/><g class="jaw"><g clip-path="url(#c-darwin)"><image href="img/wall/darwin.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="저녁 뭐 먹지?">What's for dinner?</span></button>
+    <button class="fellow" type="button" data-who="faraday" style="--i:4" aria-label="Faraday: Why do candles burn?" data-ko-label="패러데이: 초는 왜 타나?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-faraday"><path d="M298 493H437V570L418 589H317L298 570Z"/></clipPath><image href="img/wall/faraday.webp" width="800" height="1000"/><path d="M298 493H437V570L418 589H317L298 570Z"/><g class="jaw"><g clip-path="url(#c-faraday)"><image href="img/wall/faraday.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="초는 왜 타나?">Why do candles burn?</span></button>
+    <button class="fellow" type="button" data-who="ada" style="--i:5" aria-label="Ada: Can a machine think?" data-ko-label="에이다: 기계가 생각을 하나?"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="c-ada"><path d="M488 487H603V594L587 610H504L488 594Z"/></clipPath><image href="img/wall/ada.webp" width="800" height="1000"/><path d="M488 487H603V594L587 610H504L488 594Z"/><g class="jaw"><g clip-path="url(#c-ada)"><image href="img/wall/ada.webp" width="800" height="1000"/></g></g></svg><span class="bubble" data-ko="기계가 생각을 하나?">Can a machine think?</span></button>
+    <a class="dl mac" data-os="mac" href="https://github.com/Made-By-Humming/the-professor/releases/latest/download/The-Professor-mac.dmg" download aria-label="Download for Mac" data-ko-label="Mac용 받기"><svg class="arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M38 6h24v42h26L50 94 12 48h26z"/></svg><span>Mac</span></a>
+    <a class="dl win" data-os="win" href="https://github.com/Made-By-Humming/the-professor/releases/latest/download/The-Professor-windows.exe" download aria-label="Download for Windows" data-ko-label="Windows용 받기"><svg class="arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M38 6h24v42h26L50 94 12 48h26z"/></svg><span>Windows</span></a>
+  </div>
+</section>
+
+<section class="royal" id="sit">
+  <img class="print" src="img/wall/royal.webp" width="2000" height="1393" alt="An 1802 caricature of a Royal Institution lecture going wrong">
+  <img class="print paint" src="img/wall/royal.webp" width="2000" height="1393" alt="">
+  <h2 data-ko="아무 데나 앉아요">Sit him anywhere</h2>
+  <button class="drag" type="button" aria-label="Move the professor. Drag, or use the arrow keys" data-ko-label="교수 옮기기. 끌거나 화살표 키를 누르세요"><span class="bubble" role="status"></span><img src="img/full.webp" width="762" height="1400" alt="" draggable="false"><canvas aria-hidden="true"></canvas></button>
+</section>
+
+<section class="choir" id="sing">
+  <h2 class="up" data-ko="부르면 따라 불러요">He sings it back</h2>
+  <div class="ctl up" style="--d:.08s"><button class="key play" type="button" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="a" d="M22 8l66 42-66 42z"/><path class="b" d="M16 16h68v68H16z"/></svg><span data-ko="들어보기">Listen</span></button><button class="key mic" type="button" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="a" cx="50" cy="50" r="38"/><path class="b" d="M16 16h68v68H16z"/></svg><span data-ko="불러보기">Sing</span></button></div>
+  <div class="row"><div class="lead" style="--i:3"><img src="img/singing.webp" width="701" height="1395" alt="The professor singing, head raised" loading="lazy"><canvas aria-hidden="true"></canvas></div></div>
+</section>
+
+<section class="take" id="take">
+  <h2 class="up" data-ko="데려가세요">Take him home</h2>
+  <a class="dl mac big" data-os="mac" href="https://github.com/Made-By-Humming/the-professor/releases/latest/download/The-Professor-mac.dmg" download aria-label="Download for Mac" data-ko-label="Mac용 받기"><svg class="arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M38 6h24v42h26L50 94 12 48h26z"/></svg><span>Mac</span></a>
+  <a class="dl win big" data-os="win" href="https://github.com/Made-By-Humming/the-professor/releases/latest/download/The-Professor-windows.exe" download aria-label="Download for Windows" data-ko-label="Windows용 받기"><svg class="arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M38 6h24v42h26L50 94 12 48h26z"/></svg><span>Windows</span></a>
+  <img class="him" src="img/front.webp" width="688" height="1400" alt="The professor facing you" loading="lazy">
+</section>
+</main>
+<script type="module" src="page.js?14"></script>
+</body>
+</html>
